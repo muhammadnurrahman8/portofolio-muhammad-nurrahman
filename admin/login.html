@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Login — Portofolio Muhammad Nurrahman</title>
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+
+<div class="login-wrap">
+  <div class="login-card">
+    <button class="theme-toggle login-card-toggle" id="themeToggle" title="Ganti tema" aria-label="Ganti tema">🌙</button>
+    <div class="login-icon">🔒</div>
+    <h1>Admin Panel</h1>
+    <p class="sub">Portofolio Muhammad Nurrahman</p>
+
+    <form id="loginForm">
+      <div class="field">
+        <label for="username">Username</label>
+        <input type="text" id="username" placeholder="Masukkan username" required autocomplete="username">
+      </div>
+      <div class="field">
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Masukkan password" required autocomplete="current-password">
+      </div>
+      <p class="error-msg" id="errorMsg">Username atau password salah.</p>
+      <button type="submit" class="btn">Masuk →</button>
+    </form>
+
+    <a href="../index.html" class="back-link">← Kembali ke Portofolio</a>
+    <div class="hint-box">password: <strong>admin</strong> / <strong>admin123</strong></div>
+  </div>
+</div>
+
+<script src="js/admin-theme.js"></script>
+<script src="js/admin-auth.js"></script>
+</body>
+</html>

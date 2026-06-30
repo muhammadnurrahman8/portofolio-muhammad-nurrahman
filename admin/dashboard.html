@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard Admin — Portofolio</title>
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+
+<div class="dash-wrap">
+  <aside class="sidebar">
+    <div class="brand">Admin </div>
+    <div class="side-link active" data-view="dashboard">📊 Dashboard</div>
+    <div class="side-link" data-view="form">➕ Tambah Proyek</div>
+    <div class="side-link" data-view="ubah">🔑 Ubah Password</div>
+    <div class="side-link side-logout" id="logoutBtn">⏻ Keluar</div>
+  </aside>
+
+  <main class="main">
+
+    <!-- ===== VIEW: Dashboard ===== -->
+    <div id="view-dashboard">
+      <div class="main-header">
+        <div>
+          <h2>Dashboard</h2>
+          <p>Kelola data proyek portofolio</p>
+        </div>
+        <div class="header-actions">
+          <button class="theme-toggle" id="themeToggle" title="Ganti tema" aria-label="Ganti tema">🌙</button>
+          <button class="btn-small" id="tambahProyekBtn">+ Tambah Proyek</button>
+        </div>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-icon">📁</div>
+        <div>
+          <div class="stat-num" id="statCount">0</div>
+          <div class="stat-label">Total Proyek</div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">Daftar Proyek</div>
+        <table>
+          <thead>
+            <tr><th>Judul</th><th>Tags</th><th>Tanggal</th><th>Aksi</th></tr>
+          </thead>
+          <tbody id="proyekTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- ===== VIEW: Tambah / Edit Proyek ===== -->
+    <div id="view-form" style="display:none;">
+      <div class="main-header">
+        <div>
+          <h2 id="formTitle">+ Tambah Proyek</h2>
+          <p>Isi detail proyek di bawah ini</p>
+        </div>
+      </div>
+      <div class="panel">
+        <form class="form-grid" id="proyekForm">
+          <input type="hidden" id="editIndex" value="-1">
+          <div>
+            <label for="judul">Judul Proyek*</label>
+            <input type="text" id="judul" placeholder="contoh: GearUp Marketplace" required>
+          </div>
+          <div>
+            <label for="deskripsi">Deskripsi*</label>
+            <textarea id="deskripsi" placeholder="Jelaskan singkat proyek ini" required></textarea>
+          </div>
+          <div>
+            <label for="tags">Teknologi (pisahkan dengan koma)</label>
+            <input type="text" id="tags" placeholder="contoh: PHP, MySQL, CSS">
+          </div>
+          <div class="two-col">
+            <div>
+              <label for="linkDemo">Link Demo</label>
+              <input type="text" id="linkDemo" placeholder="https://...">
+            </div>
+            <div>
+              <label for="linkGithub">Link GitHub</label>
+              <input type="text" id="linkGithub" placeholder="https://github.com/...">
+            </div>
+          </div>
+          <div>
+            <label for="tanggal">Tanggal</label>
+            <input type="text" id="tanggal" placeholder="contoh: 30 Jun 2026">
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn-small" id="submitProyekBtn">💾 Simpan Proyek</button>
+            <button type="button" class="btn-outline" id="resetFormBtn">Reset</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- ===== VIEW: Ubah Password ===== -->
+    <div id="view-ubah" style="display:none;">
+      <div class="main-header">
+        <div>
+          <h2>Ubah Password</h2>
+          <p>Perbarui username & password admin</p>
+        </div>
+      </div>
+      <div class="panel">
+        <form class="form-grid" id="passForm">
+          <div>
+            <label for="newUser">Username Baru</label>
+            <input type="text" id="newUser" required>
+          </div>
+          <div>
+            <label for="newPass">Password Baru</label>
+            <input type="password" id="newPass" required>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn-small">💾 Simpan Perubahan</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<script src="js/admin-theme.js"></script>
+<script src="js/admin-dashboard.js"></script>
+</body>
+</html>

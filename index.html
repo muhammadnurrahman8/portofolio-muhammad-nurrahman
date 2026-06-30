@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muhammad Nurrahman — Portofolio</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="container">
+    <a href="#home" class="brand"> <span>Muhammad Nurrahman</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#pendidikan">Pendidikan</a></li>
+      <li><a href="#stack">Skills</a></li>
+      <li><a href="#proyek">Proyek</a></li>
+      <li><a href="#todo">Todo List</a></li>
+      <li><a href="#kontak">Kontak</a></li>
+      <li><a href="admin/login.html" class="admin-link">Admin</a></li>
+      <li>
+        <button class="theme-toggle" id="themeToggle">🌙 Mode</button>
+      </li>
+    </ul>
+    <button class="nav-toggle" id="navToggle">☰</button>
+  </div>
+</nav>
+
+<header class="hero" id="home">
+  <div class="container">
+    <div>
+      <span class="badge">● Available for work</span>
+      <h1>Muhammad Nurrahman<span class="dot">.</span></h1>
+      <p>Mahasiswa Teknik Informatika di UIR angkatan 2024. Passionate dalam Web Development, UI/UX Design, dan Game Development.</p>
+      <div class="btn-row">
+        <a href="#proyek" class="btn btn-primary">Lihat Proyek</a>
+        <a href="#kontak" class="btn btn-secondary">Hubungi Saya</a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <img src="foto.jpeg" alt="Foto Muhammad Nurrahman" onerror="this.src='https://placehold.co/230x230?text=Foto'">
+    </div>
+  </div>
+</header>
+
+<section class="about" id="about">
+  <div class="container">
+    <div class="eyebrow">Tentang Saya</div>
+    <h2 class="section-title">Siapa Saya?</h2>
+    <p class="section-sub">Kenalan lebih dekat dengan saya</p>
+    <div class="about-grid">
+      <div>
+        <p>Halo! Saya <strong>Muhammad Nurrahman</strong>, mahasiswa Program Studi Teknik Informatika di Universitas Islam Riau (UIR), angkatan 2024 dengan NPM 243510799.</p>
+        <p>Saya berasal dari Bangkinang, Riau. Saat ini saya sedang mengembangkan skill di bidang web development, terutama frontend dan backend dengan PHP & MySQL.</p>
+        <p>Tujuan karir saya adalah bekerja di perusahaan teknologi besar sambil terus berkembang di bidang UI/UX Design dan Game Development.</p>
+      </div>
+      <div class="info-cards">
+        <div class="info-card"><div class="icon">🎓</div><div><div class="label">Universitas</div><div class="value">Universitas Islam Riau (UIR)</div></div></div>
+        <div class="info-card"><div class="icon">💻</div><div><div class="label">Program Studi</div><div class="value">Teknik Informatika</div></div></div>
+        <div class="info-card"><div class="icon">🆔</div><div><div class="label">NPM</div><div class="value">243510799</div></div></div>
+        <div class="info-card"><div class="icon">📍</div><div><div class="label">Asal</div><div class="value">Bangkinang, Riau</div></div></div>
+        <div class="info-card"><div class="icon">🎯</div><div><div class="label">Minat</div><div class="value">Web Dev, UI/UX, Game Dev, Robitic</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="pendidikan">
+  <div class="container">
+    <div class="eyebrow">Riwayat</div>
+    <h2 class="section-title">Riwayat Pendidikan</h2>
+    <p class="section-sub">Perjalanan pendidikan saya hingga saat ini</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Tahun</th><th>Institusi</th><th>Jurusan</th></tr></thead>
+        <tbody>
+          <tr><td>2024 - Sekarang</td><td>Universitas Islam Riau</td><td>Teknik Informatika</td></tr>
+          <tr><td>2021 - 2024</td><td>SMA Negeri 1 Kampar</td><td>IPA</td></tr>
+          <tr><td>2018 - 2021</td><td>Pondok PPCA Kampar</td><td>Umum</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="stack">
+  <div class="container">
+    <div class="eyebrow">Tech Stack</div>
+    <h2 class="section-title">Teknologi yang Saya Kuasai</h2>
+    <p class="section-sub">Tools dan bahasa pemrograman yang sering saya gunakan</p>
+    <div class="stack-grid">
+      <div class="stack-item"><span class="glyph">🟧</span>HTML</div>
+      <div class="stack-item"><span class="glyph">🟦</span>CSS</div>
+      <div class="stack-item"><span class="glyph">🟨</span>JavaScript</div>
+      <div class="stack-item"><span class="glyph">🐘</span>PHP</div>
+      <div class="stack-item"><span class="glyph">🛢️</span>MySQL</div>
+      <div class="stack-item"><span class="glyph">🐍</span>Python</div>
+      <div class="stack-item"><span class="glyph">🎨</span>UI/UX</div>
+      <div class="stack-item"><span class="glyph">🔀</span>Git & GitHub</div>
+    </div>
+  </div>
+</section>
+
+<section id="proyek">
+  <div class="container">
+    <div class="eyebrow">Portofolio</div>
+    <h2 class="section-title">Proyek Saya</h2>
+    <p class="section-sub">3 proyek yang telah saya kerjakan</p>
+    <div class="proyek-grid" id="proyekGrid"></div>
+  </div>
+</section>
+
+<section id="todo">
+  <div class="container">
+    <div class="eyebrow">Produktivitas</div>
+    <h2 class="section-title" style="text-align:center">Todo List</h2>
+    <p class="section-sub" style="text-align:center">Catat tugas kuliahmu di sini</p>
+    <div class="todo-card">
+      <h3>📋 Todo List</h3>
+      <div class="todo-input-row">
+        <input type="text" id="todoInput" placeholder="Tambah tugas baru...">
+        <button class="btn btn-primary" id="todoAddBtn">Tambah</button>
+      </div>
+      <div class="todo-list" id="todoList"></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="kontak">
+  <div class="container">
+    <div class="eyebrow">Kontak</div>
+    <h2 class="section-title">Hubungi Saya</h2>
+    <p class="section-sub">Ada ide kerja sama, pertanyaan, atau sekadar ingin menyapa? Jangan ragu untuk menghubungi saya.</p>
+    <div class="contact-grid">
+      <form id="contactForm">
+        <div>
+          <label for="nama">Nama Lengkap</label>
+          <input type="text" id="nama" placeholder="Masukkan nama Anda" required>
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="contoh@email.com" required>
+        </div>
+        <div>
+          <label for="pesan">Pesan / Saran</label>
+          <textarea id="pesan" placeholder="Tulis pesan Anda di sini" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Kirim</button>
+        <p class="form-status" id="formStatus">Pesan berhasil dikirim, terima kasih!</p>
+      </form>
+      <div class="contact-info">
+        <div class="info-card"><div class="icon">✉️</div><div><div class="label">Email</div><div class="value">muhammadnurrahman300@email.com</div></div></div>
+        <div class="info-card"><div class="icon">🐙</div><div><div class="label">GitHub</div><div class="value">github.com/muhammadnurrahman8</div></div></div>
+        <div class="info-card"><div class="icon">📍</div><div><div class="label">Lokasi</div><div class="value">Bangkinang, Riau, Indonesia</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2024 Muhammad Nurrahman. All rights reserved. — NPM 243510799
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
